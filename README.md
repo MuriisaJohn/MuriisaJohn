@@ -1,29 +1,99 @@
-<h1 align="center">Hi 👋, I'm Muriisa John</h1>
-<h3 align="center">A passionate fullstack developer from Uganda</h3>
+<!-- ===================== HEADER ===================== -->
+<div align="center">
 
-- 🔭 I’m currently working on bidirectional sign language translation app
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Muriisa%20John&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Developer%20%E2%80%A2%20Uganda%20%F0%9F%87%BA%F0%9F%87%AC&descSize=18&descAlignY=60" alt="header" />
 
-- 🌱 I’m currently learning **Machine learning**
+<a href="https://muriisa.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Muriisa+John;Fullstack+Developer+from+Uganda;Building+a+Sign+Language+Translation+App;Learning+Machine+Learning+%F0%9F%A4%96" alt="Typing SVG" />
+</a>
 
-- 👯 I’m looking to collaborate on **Machine learning**
+<br/>
 
-- 🤝 I’m looking for help with **bidirectional sign language translation app**
+<img src="https://komarev.com/ghpvc/?username=muriisajohn&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="profile views" />
+<a href="https://muriisa.vercel.app"><img src="https://img.shields.io/badge/Portfolio-muriisa.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="portfolio" /></a>
+<a href="mailto:murisajon@gmail.com"><img src="https://img.shields.io/badge/Email-murisajon@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
 
-- 👨‍💻 All of my projects are available at [https://muriisa.vercel.app](https://muriisa.vercel.app/)
-- 💬 Ask me about **Web development**
+</div>
 
-- 📫 How to reach me **murisajon@gmail.com**
+---
 
-- ⚡ Fun fact **I love playing basketball**
+## 👨‍💻 About Me
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/muriisajon" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="muriisajon" height="30" width="40" /></a>
-<a href="https://fb.com/muriisa john" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="muriisa john" height="30" width="40" /></a>
-<a href="https://instagram.com/muriisajon" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="muriisajon" height="30" width="40" /></a>
-</p>
+I'm a passionate fullstack developer from Uganda who loves turning ideas into useful products.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+| | |
+|---|---|
+| 🔭 **Working on** | A **bidirectional sign language translation app** |
+| 🌱 **Learning** | **Machine Learning** |
+| 👯 **Collaborating on** | **Machine Learning** projects |
+| 🤝 **Looking for help with** | The **sign language translation app** |
+| 💬 **Ask me about** | **Web development** |
+| 🌐 **Portfolio** | [muriisa.vercel.app](https://muriisa.vercel.app) |
+| 📫 **Reach me at** | [murisajon@gmail.com](mailto:murisajon@gmail.com) |
+| ⚡ **Fun fact** | I love playing basketball 🏀 |
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=muriisajohn&show_icons=true&locale=en&layout=compact" alt="muriisajohn" /></p>
+---
+
+## 🚀 Currently Building
+
+> **🤟 Bidirectional Sign Language Translation App**
+> An app that translates sign language to text/speech and text/speech back to sign language, helping bridge the communication gap for the deaf and hard-of-hearing community.
+>
+> 🙋 **Open to contributors**, especially if you have experience with machine learning or computer vision!
+
+---
+
+## 🛠️ Languages & Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,php,python,java,flutter,dart&theme=dark" alt="languages" />
+<br/>
+<img src="https://skillicons.dev/icons?i=mysql,firebase,aws,figma,photoshop,git,github,vercel&theme=dark" alt="tools" />
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=muriisajohn&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muriisajohn&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=muriisajohn&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=muriisajohn&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://twitter.com/muriisajon"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
+<a href="https://instagram.com/muriisajon"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://fb.com/muriisa%20john"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="mailto:murisajon@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://muriisa.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+
+<br/><br/>
+
+*⭐ If you like my work, consider giving a star to my repos!*
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="footer" />
